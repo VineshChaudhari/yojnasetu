@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+  <rect width="192" height="192" rx="36" fill="#FF7D0A"/>
+  <rect x="0" y="0" width="192" height="6" fill="#FF9933"/>
+  <rect x="0" y="186" width="192" height="6" fill="#138808"/>
+  <text x="96" y="138" font-size="100" text-anchor="middle" fill="white" font-family="serif" font-weight="bold">स</text>
+</svg>

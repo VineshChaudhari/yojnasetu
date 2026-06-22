@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Noto Sans', 'Noto Sans Devanagari', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  * { box-sizing: border-box; }
+}
+
+@layer utilities {
+  .scrollbar-hide::-webkit-scrollbar { display: none; }
+  .scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
+}
+
+/* ── Print styles — action plan prints cleanly ──────────────────────────── */
+@media print {
+  body { font-family: 'Noto Sans', sans-serif; font-size: 12pt; }
+  header, button, nav, .no-print { display: none !important; }
+  .app-shell { box-shadow: none !important; max-width: 100% !important; }
+  h1, h2, h3 { color: #000; page-break-after: avoid; }
+  p { orphans: 3; widows: 3; }
+  .scheme-card { page-break-inside: avoid; border: 1px solid #ccc; margin-bottom: 12pt; padding: 8pt; }
+  body::before {
+    content: "YojnaSetu — Welfare Scheme Action Plan";
+    display: block; font-size: 16pt; font-weight: bold;
+    margin-bottom: 12pt; border-bottom: 2pt solid #FF9933;
+    padding-bottom: 6pt; color: #000;
+  }
+  body::after {
+    content: "AI guidance only. Verify eligibility at CSC before applying. Helpline: 1800-121-3468";
+    display: block; font-size: 9pt; color: #555;
+    margin-top: 20pt; border-top: 1pt solid #ccc; padding-top: 6pt;
+  }
+}

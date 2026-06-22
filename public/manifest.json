@@ -1,0 +1,39 @@
+{
+  "name": "YojnaSetu — योजना सेतु",
+  "short_name": "YojnaSetu",
+  "description": "AI-powered welfare scheme navigator for India. Find every government scheme you qualify for.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFFFFF",
+  "theme_color": "#FF7D0A",
+  "lang": "hi",
+  "categories": ["government", "social", "utilities"],
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ],
+  "shortcuts": [
+    {
+      "name": "New Search",
+      "short_name": "Search",
+      "description": "Start a new scheme search",
+      "url": "/",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/screenshots/chat.png",
+      "sizes": "390x844",
+      "type": "image/png",
+      "label": "Setu conversation — collecting your profile"
+    },
+    {
+      "src": "/screenshots/results.png",
+      "sizes": "390x844",
+      "type": "image/png",
+      "label": "Results — matched schemes with action plan"
+    }
+  ]
+}
