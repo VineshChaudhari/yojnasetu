@@ -1,4 +1,4 @@
-# 🌉 YojnaSetu · योजना सेतु
+# YojnaSetu · योजना सेतु
 
 > **AI-powered welfare scheme navigator for India**  
 > USAII Global AI Hackathon 2026 — College Track: AI for Life, Learning & Work
@@ -53,9 +53,9 @@ node scripts/test-api.mjs plan      # Action plan generation
 ## Try the Demo
 
 When you open the app, tap one of the three demo profiles:
-- 🌾 **Meena** — Widowed farmer, Rajasthan (flagship demo)
-- 🏗️ **Ramesh** — Construction worker, Uttar Pradesh
-- 🎓 **Priya** — Student with disability, Maharashtra
+-  **Meena** — Widowed farmer, Rajasthan (flagship demo)
+-  **Ramesh** — Construction worker, Uttar Pradesh
+-  **Priya** — Student with disability, Maharashtra
 
 The demo skips the conversation and runs the full matching + plan pipeline immediately.
 
@@ -129,7 +129,7 @@ vercel --prod
 # Add VITE_ANTHROPIC_API_KEY in Vercel dashboard → Settings → Environment Variables
 ```
 
-⚠️ **Security note:** The current setup calls the Anthropic API directly from the browser (client-side). This exposes the API key in the browser. For production, move the API calls to a Vercel serverless function (`/api/chat.js`). For hackathon demo purposes, client-side is acceptable.
+ **Security note:** The current setup calls the Anthropic API directly from the browser (client-side). This exposes the API key in the browser. For production, move the API calls to a Vercel serverless function (`/api/chat.js`). For hackathon demo purposes, client-side is acceptable.
 
 ---
 
